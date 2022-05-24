@@ -4,4 +4,4 @@
 
 > 💠 Docs are **Work In Progress**
 
-> ⛈️ Becouse of current setuation in world and my personal tasks, development may be slow, sorry for that, but it is what it is.
+> ⛈️ Because of the current situation in the world and my personal tasks, development may be slow, sorry for that, but it is what it is.

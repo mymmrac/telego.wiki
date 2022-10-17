@@ -1,6 +1,6 @@
 # 📄 Welcome to the Telego Wiki!
 
-## Full documentation can be seen here ⇒ [mymmrac.github.io/telego-docs](https://mymmrac.github.io/telego-docs)
+## Full documentation can be seen here ⇒ [telego.ml](https://telego.ml)
 
 > 💠 Docs are **Work In Progress**
 

@@ -1,3 +1,3 @@
 <p align="center">
-👉 <a href="https://telego.ml">Telego Docs</a> 👈
+👉 <a href="https://telego.pixelbox.dev">Telego Docs</a> 👈
 </p>

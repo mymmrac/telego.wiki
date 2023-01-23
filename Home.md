@@ -1,6 +1,6 @@
 # 📄 Welcome to the Telego Wiki!
 
-## Full documentation can be seen here ⇒ [telego.ml](https://telego.ml)
+## Full documentation can be seen here ⇒ [telego.pixelbox.dev](https://telego.pixelbox.dev)
 
 > 💠 Docs are **Work In Progress**
 
